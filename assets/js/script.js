@@ -81,3 +81,32 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+const avatar = document.querySelector('.avatar');
+
+let showingFront = true;
+let isAnimating = false;
+
+function flipAvatar() {
+  if (isAnimating) return;
+  isAnimating = true;
+
+  avatar.classList.add('is-flipping');
+
+  setTimeout(() => {
+    avatar.src = showingFront
+      ? avatar.dataset.back
+      : avatar.dataset.front;
+
+    showingFront = !showingFront;
+  }, 300);
+
+  setTimeout(() => {
+    avatar.classList.remove('is-flipping');
+    isAnimating = false;
+  }, 600);
+}
+
+avatar.addEventListener('mouseenter', flipAvatar);
+
+avatar.addEventListener('click', flipAvatar);

@@ -22,7 +22,14 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Lautaro Martino" width="80">
+          <img
+            src="./assets/images/real-photo.png"
+            data-front="./assets/images/real-photo.png"
+            data-back="./assets/images/my-avatar.png"
+            alt="Lautaro Martino"
+            width="80"
+            class="avatar"
+          >
         </figure>
 
         <div class="info-content">
@@ -260,6 +267,19 @@
           </div>
       
           <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                Universidad Tecnológica Nacional – Facultad Regional Córdoba
+              </h4>
+      
+              <span>Febrero 2023 — Presente</span>
+      
+              <p class="timeline-text">
+                Ingeniería en Sistemas de Información. Formación enfocada en desarrollo de software,
+                bases de datos, análisis de sistemas y arquitectura de aplicaciones.
+              </p>
+            </li>
       
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">
@@ -274,18 +294,7 @@
               </p>
             </li>
       
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">
-                Universidad Tecnológica Nacional – Facultad Regional Córdoba
-              </h4>
-      
-              <span>Febrero 2023 — Presente</span>
-      
-              <p class="timeline-text">
-                Ingeniería en Sistemas de Información. Formación enfocada en desarrollo de software,
-                bases de datos, análisis de sistemas y arquitectura de aplicaciones.
-              </p>
-            </li>
+
       
           </ol>
       
@@ -340,91 +349,62 @@
       
         <!-- Habilidades -->
         <section class="skill">
-      
+
           <h3 class="h3 skills-title">Habilidades</h3>
-      
-          <ul class="skills-list content-card">
-      
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Python · Django</h5>
-                <data value="95">95%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-            </li>
-
-            
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">React · Node.js</h5>
-                <data value="85">85%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-      
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">SQL · Bash · Automatización</h5>
-                <data value="85">85%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-      
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Linux</h5>
-                <data value="80">80%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">AWS · Nginx · Gunicorn</h5>
-                <data value="75">75%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 75%;"></div>
-              </div>
-            </li>
-      
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Git · GitHub · GitLab</h5>
-                <data value="90">90%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-      
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Inglés avanzado</h5>
-                <data value="90">90%</data>
-              </div>
-      
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-      
-          </ul>
-      
+        
+          <div class="skills-list content-card">
+        
+            <div class="skill-group">
+              <h5 class="h5">Backend</h5>
+              <ul class="skill-tags">
+                <li>Python</li>
+                <li>Django</li>
+                <li>Node.js</li>
+              </ul>
+            </div>
+        
+            <div class="skill-group">
+              <h5 class="h5">Frontend</h5>
+              <ul class="skill-tags">
+                <li>React</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+        
+            <div class="skill-group">
+              <h5 class="h5">DevOps / Sistemas</h5>
+              <ul class="skill-tags">
+                <li>Linux</li>
+                <li>AWS</li>
+                <li>Nginx</li>
+                <li>Gunicorn</li>
+                <li>Bash</li>
+                <li>Automatización</li>
+              </ul>
+            </div>
+        
+            <div class="skill-group">
+              <h5 class="h5">Datos & Control de versiones</h5>
+              <ul class="skill-tags">
+                <li>SQL</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>GitLab</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h5 class="h5">Idiomas</h5>
+              <ul class="skill-tags">
+                <li>Español nativo</li>
+                <li>Inglés avanzado</li>
+                <li>Portugues básico</li>
+              </ul>
+            </div>
+  
+          </div>
+        
         </section>
       
       </article>
@@ -449,6 +429,25 @@
           <ul class="project-list">
 
             <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="https://github.com/lauto16/Stock-SalesAPP">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.png" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">TiendaClick</h3>
+
+                <p class="project-category">Desarrollo web (Frontend y Backend Local)</p>
+                <p class="project-category subtext">2025</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
               <a href="https://utnmaterias.com.ar">
 
                 <figure class="project-img">
@@ -462,6 +461,7 @@
                 <h3 class="project-title">UTNMaterias</h3>
 
                 <p class="project-category">Desarrollo web (Frontend y Backend)</p>
+                <p class="project-category subtext">2024</p>
 
               </a>
             </li>
@@ -479,28 +479,70 @@
 
                 <h3 class="project-title">Lavadero Athiel</h3>
 
-                <p class="project-category">Desarrollo web (Frontend)</p>
+                <p class="project-category">Desarrollo web (Landing page)</p>
+                <p class="project-category subtext">2024</p>
 
               </a>
             </li>
 
             <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://github.com/lauto16/Stock-SalesAPP">
+              <a href="https://github.com/lauto16/Pone-la-pava">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
 
-                  <img src="./assets/images/project-3.png" alt="finance" loading="lazy">
+                  <img src="./assets/images/project-5.jpeg" alt="finance" loading="lazy">
                 </figure>
 
-                <h3 class="project-title">TiendaClick</h3>
+                <h3 class="project-title">Pone la pava - Chat en tiempo real</h3>
 
-                <p class="project-category">Desarrollo web (Frontend y Backend Local)</p>
+                <p class="project-category">Desarrollo web con Websockets (Frontend y Backend)</p>
+                <p class="project-category subtext">2024</p>
 
               </a>
             </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="https://github.com/lauto16/Equity-research">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-6.jpeg" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Equity research</h3>
+
+                <p class="project-category">Automatización para recolección de datos de acciones</p>
+                <p class="project-category subtext">2024</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="https://github.com/lauto16/CATTE-Gestion/">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.jpeg" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Catte - Inventario</h3>
+
+                <p class="project-category">Desarrollo de app de escritorio para local de indumentaria</p>
+                <p class="project-category subtext">2022</p>
+
+              </a>
+            </li>
+
+            
 
           </ul>
 
